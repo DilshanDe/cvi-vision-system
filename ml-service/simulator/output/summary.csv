@@ -1,0 +1,4 @@
+policy,meanReward,lookedRatio,tiredPerSession,finalAbility,abilityGain
+Rule-based,0.4908,0.7907,0.6355,0.6899,0.2687
+Static,0.5611,0.8574,0.79,0.622,0.205
+Thompson (AI),0.499,0.7917,0.695,0.6998,0.2726
